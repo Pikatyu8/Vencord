@@ -25,3 +25,7 @@ ExtensionCache/
 /settings
 
 .env
+/.github
+bundle*.*
+TODO.md
+exported_modules.*
