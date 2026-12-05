@@ -25,3 +25,8 @@ ExtensionCache/
 /settings
 
 .env
+bundler.py
+bundler_modules.py
+bundler_tree.py
+exported_modules.txt
+TODO.md
